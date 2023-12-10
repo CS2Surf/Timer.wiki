@@ -1,3 +1,5 @@
+# Trigger Naming Standards
+
 When porting/making maps, you can use trigger_multiples to mark out zones the timer can hook into. To ensure maps function correctly with the timer, please follow these standards when naming the triggers:
 
 ## Map Zones

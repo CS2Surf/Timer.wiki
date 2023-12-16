@@ -8,7 +8,7 @@ When porting/making maps, you can use `trigger_multiples` to mark out zones the 
 - `map_end` - End zone of map
 - `(s)tageX_start` - Start zone of stage X 
 - `(b)onusX_start` - Start zone of bonus X
-- `(b)onusX_checkpointY` - Checkpoint Y of bonus X
+- `(b)onusX_(c)heck(p)ointY` - Checkpoint Y of bonus X
 - `(b)onusX_end` - End zone of bonus X
 
 _Brackets indicate shorthand. For example: `s4_start`, `b2_end`, `map_cp1`, `b2_cp3`_

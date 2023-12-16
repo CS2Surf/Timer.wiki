@@ -18,3 +18,12 @@ _Brackets indicate shorthand. For example: `s4_start`, `b2_end`, `map_cp1`, `b2_
 - `(s)urf(t)imer_reset` - Stop the player's timer and send them back to the start zone if touched. Useful to block off areas/skips from access. 
 
 _Brackets indicate shorthand. For example: `st_stop`, `st_reset`_
+
+# Usage of `info_teleport_destination` 
+
+The timer uses `info_teleport_destination` to identify what angle a player should be facing when they use any command to teleport to a specific zone. (Eg: `/r`, `/rs`, `/stage`, etc)
+
+To ensure intended functionality when these commands are used, follow these guidelines:
+- Make sure your `info_teleport_destination` is inside the zone trigger for whatever zone it is used for. Otherwise, the timer will simply ignore it.
+- Make sure your `info_teleport_destination` is facing the intended direction you want players facing when they spawn. 
+

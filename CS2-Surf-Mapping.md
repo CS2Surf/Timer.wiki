@@ -24,6 +24,7 @@ _Brackets indicate shorthand. For example: `st_stop`, `st_reset`_
 The timer uses `info_teleport_destination` to identify what angle a player should be facing when they use any command to teleport to a specific zone. (Eg: `/r`, `/rs`, `/stage`, etc)
 
 To ensure intended functionality when these commands are used, follow these guidelines:
-- Make sure your `info_teleport_destination` is inside the zone trigger for whatever zone it is used for. Otherwise, the timer will simply ignore it.
+- You can place the `info_teleport_destination` inside the start zone trigger for whatever zone it is used for. The timer will automatically associate it with the start zone it is inside. We recommend doing this where possible.
+- If you cannot place it inside the intended start zone trigger, ensure the `info_teleport_destination` is named the same as the intended zone. For example, if you have a start zone called `map_start`, the `info_teleport_destination` should be named `map_start` for the timer to use it.
 - Make sure your `info_teleport_destination` is facing the intended direction you want players facing when they spawn. 
 

@@ -25,6 +25,6 @@ The timer uses `info_teleport_destination` to identify what angle a player shoul
 
 To ensure intended functionality when these commands are used, follow these guidelines:
 - You can place the `info_teleport_destination` inside the start zone trigger for whatever zone it is used for. The timer will automatically associate it with the start zone it is inside. We recommend doing this where possible.
-- If you cannot place it inside the intended start zone trigger, ensure the `info_teleport_destination` is named the same as the intended zone. For example, if you have a start zone called `map_start`, the `info_teleport_destination` should be named `map_start` for the timer to use it.
+- If you cannot place it inside the intended start zone trigger, ensure the `info_teleport_destination` is named as `spawn_[zone_name_here]` to associate it with the intended zone. For example, if you have a start zone called `map_start`, the `info_teleport_destination` should be named `spawn_map_start` for the timer to use it.
 - Make sure your `info_teleport_destination` is facing the intended direction you want players facing when they spawn. 
 
